@@ -1,0 +1,6 @@
+[Unit]
+Description=No ExecStart
+
+[Service]
+Type=simple
+User=nobody

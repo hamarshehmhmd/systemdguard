@@ -1,0 +1,13 @@
+[Match]
+
+[Network]
+DHCP=yes
+IPv6AcceptRa=yes
+LLMNR=no
+Adress=10.0.0.2/24
+
+[Adress]
+Address=10.0.0.3/24
+
+[DHCP]
+UseMTU=true

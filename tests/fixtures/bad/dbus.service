@@ -1,0 +1,7 @@
+[Unit]
+Description=DBus without name
+
+[Service]
+Type=dbus
+ExecStart=/usr/bin/daemon
+User=daemon

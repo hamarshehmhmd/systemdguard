@@ -1,0 +1,6 @@
+[Unit]
+Description=Timer without trigger
+
+[Timer]
+Persistent=yes
+AccuracySec=lots

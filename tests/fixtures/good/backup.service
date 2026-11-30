@@ -1,0 +1,9 @@
+[Unit]
+Description=Backup job
+
+[Service]
+Type=oneshot
+DynamicUser=yes
+NoNewPrivileges=yes
+ExecStart=/usr/bin/restic backup /srv
+ExecStart=/bin/sh -c 'echo done on $(date +%%F) | logger'
