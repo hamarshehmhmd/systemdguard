@@ -469,7 +469,7 @@ fn schema(c: &mut Ctx) {
                     .map(|r| format!("; {r}"))
                     .unwrap_or_default();
                 let ignored = if info.parser == "warn_compat" {
-                    " and is ignored by current systemd"
+                    " and is ignored by recent systemd releases"
                 } else {
                     ""
                 };

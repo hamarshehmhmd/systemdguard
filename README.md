@@ -34,7 +34,7 @@ There are 35 rules ([full reference](docs/rules.md)):
 - **networkd.** An empty `[Match]` section (networkd ignores such files), and `.netdev` files without `Name=`/`Kind=`.
 - **Hardening and secrets.** Info-level advice that never fails CI by default: running as root, missing `NoNewPrivileges=`, `ProtectSystem=`, `PrivateTmp=` and `ProtectHome=`. Plus a warning for secrets set inline with `Environment=`, which any local user can read via `systemctl show`.
 
-It was checked against the 245 unit and network files shipped by systemd 257 and Debian 13 (trixie), and against units from Docker, containerd, Caddy, Tailscale, Grafana, Vault, Syncthing and node_exporter. That run found **zero false-positive errors**. The only warnings were real deprecations and one missing `Wants=network-online.target` pattern.
+It was checked against the 245 unit and network files shipped by systemd 257 and Debian 13 (trixie), the 460 unit files on GitHub's `ubuntu-latest` runner (checked in CI on every push), and units from Docker, containerd, Caddy, Tailscale, Grafana, Vault, Syncthing and node_exporter. That run found **zero false-positive errors**. The only warnings were real deprecations and one missing `Wants=network-online.target` pattern.
 
 ## Install
 
