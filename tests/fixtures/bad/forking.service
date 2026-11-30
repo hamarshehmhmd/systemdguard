@@ -1,0 +1,7 @@
+[Unit]
+Description=Forking without pidfile
+
+[Service]
+Type=forking
+ExecStart=/usr/sbin/legacyd
+User=legacy

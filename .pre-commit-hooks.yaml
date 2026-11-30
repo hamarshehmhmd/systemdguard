@@ -1,0 +1,8 @@
+- id: systemdguard
+  name: systemdguard
+  description: Lint systemd unit files, drop-ins and systemd-networkd .network/.netdev/.link files
+  entry: systemdguard
+  language: rust
+  files: \.(service|socket|timer|path|mount|automount|swap|slice|scope|target|network|netdev|link)$|\.d/[^/]+\.conf$
+  pass_filenames: true
+  minimum_pre_commit_version: "2.21.0"

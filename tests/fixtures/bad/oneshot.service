@@ -1,0 +1,7 @@
+[Unit]
+Description=Oneshot with restart
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/true
+Restart=always

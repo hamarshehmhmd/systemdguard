@@ -1,0 +1,6 @@
+[Unit]
+Description=@PACKAGE@ daemon
+
+[Service]
+ExecStart=@bindir@/app
+Restat=always

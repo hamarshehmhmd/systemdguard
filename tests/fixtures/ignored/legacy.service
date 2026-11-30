@@ -1,0 +1,10 @@
+# systemdguard: ignore SD212
+[Unit]
+After=network.target
+
+# systemdguard: ignore SD301 SD302 SD303 SD304 SD305
+[Service]
+ExecStart=/usr/bin/legacy
+# systemdguard: ignore SD004
+MemoryLimit=1G
+CPUShares=512
